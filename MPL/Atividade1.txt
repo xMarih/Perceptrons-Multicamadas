@@ -1,0 +1,7 @@
+Utilizando o código disponível em mlp_implementation.py to an external site., treinaremos nosso primeiro modelo baseado em uma rede neural, uma MLP padrão. Desta forma, crie seu próprio arquivo do colab com as instruções apresentadas no código original e:
+
+Crie três novos blocos de código, modificando o parâmetro "num_hiddens" do modelo;
+Para cada novo modelo, gere a curva de erro e acurácia;
+Ao final do treinamento, crie um bloco de texto e discuta a diferença entre os modelos gerados em termo de curva de aprendizado;
+Para o seu melhor modelo, crie um novo bloco, modificando a taxa de aprendizagem;
+Crie um bloco de texto discutindo a diferença entre os dois;
